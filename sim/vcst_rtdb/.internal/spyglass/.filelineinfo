@@ -1,0 +1,3 @@
+<Data Filename="./../rtl/serial_clock_generator.v" Cont="" Gate="" Block="49-54" latch_blk=""> </Data>
+<Data Filename="./../rtl/APB_slave_interface.v" Cont="" Gate="" Block="291-304 193-220 40-68 269-286 172-177" latch_blk=""> </Data>
+<Data Filename="./../rtl/shift_register.v" Cont="" Gate="" Block="24-29" latch_blk=""> </Data>

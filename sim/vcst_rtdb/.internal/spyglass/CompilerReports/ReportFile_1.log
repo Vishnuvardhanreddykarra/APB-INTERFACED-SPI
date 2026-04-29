@@ -1,0 +1,8 @@
+BEGIN_VIOLATION
+	RULENAME:LibNameOfTopModule
+	FILE_NAME:./../rtl/top_module_spi.v
+	LINE_NUMBER:1
+	MESSAGELABEL:LibNameOfTopModule_ve
+	%1(LIBNAME):DEFAULT
+END_VIOLATION
+

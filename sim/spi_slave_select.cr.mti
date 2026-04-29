@@ -1,0 +1,15 @@
+/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/slave_select_tb.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/slave_select_tb.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module slave_select_tb
+
+Top level modules:
+	slave_select_tb
+
+} {} {}} /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module slave_select
+
+Top level modules:
+	slave_select
+
+} {} {}}

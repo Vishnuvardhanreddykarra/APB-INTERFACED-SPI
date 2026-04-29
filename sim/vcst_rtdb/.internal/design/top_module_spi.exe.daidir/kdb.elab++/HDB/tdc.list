@@ -1,0 +1,5 @@
+./../rtl/APB_slave_interface.v
+./../rtl/serial_clock_generator.v
+./../rtl/shift_register.v
+./../rtl/slave_select.v
+./../rtl/top_module_spi.v

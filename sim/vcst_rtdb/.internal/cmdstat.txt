@@ -1,0 +1,256 @@
+
+
+### analyze	Num_calls 1	Total_time 00:00:00.362561	Total malloc-M 2
+1	File:vc_lint.tcl::9	Time:00:00:00.362561	 Malloc-MB:2
+
+### check_lint_noblock	Num_calls 1	Total_time 00:00:00.348294	Total malloc-M 5
+1	File:vc_lint.tcl::11	Time:00:00:00.348294	 Malloc-MB:5
+
+### compress_hdl	Num_calls 1	Total_time 00:00:00.011880	Total malloc-M 1
+1	File:vc_lint.tcl::5	Time:00:00:00.011880	 Malloc-MB:1
+
+### compress_violations	Num_calls 1	Total_time 00:00:00.011822	Total malloc-M 1
+1	File:vc_lint.tcl::5	Time:00:00:00.011822	 Malloc-MB:1
+
+### configure_infer_setup_start_pts	Num_calls 1	Total_time 00:00:00.000064	Total malloc-M 0
+
+### configure_lint_tag_parameter	Num_calls 45	Total_time 00:00:00.116582	Total malloc-M 1
+1	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::72	Time:00:00:00.003611	 Malloc-MB:0
+2	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::71	Time:00:00:00.003582	 Malloc-MB:0
+3	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::79	Time:00:00:00.003258	 Malloc-MB:0
+4	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::88	Time:00:00:00.003229	 Malloc-MB:0
+5	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::80	Time:00:00:00.003223	 Malloc-MB:0
+6	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::106	Time:00:00:00.003144	 Malloc-MB:0
+7	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::24	Time:00:00:00.003123	 Malloc-MB:0
+8	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::18	Time:00:00:00.003072	 Malloc-MB:1
+9	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::74	Time:00:00:00.002807	 Malloc-MB:0
+10	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::110	Time:00:00:00.002721	 Malloc-MB:0
+11	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::130	Time:00:00:00.002682	 Malloc-MB:0
+12	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::77	Time:00:00:00.002669	 Malloc-MB:0
+13	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::52	Time:00:00:00.002665	 Malloc-MB:0
+14	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::75	Time:00:00:00.002645	 Malloc-MB:0
+15	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::109	Time:00:00:00.002563	 Malloc-MB:0
+16	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::34	Time:00:00:00.002552	 Malloc-MB:0
+17	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::102	Time:00:00:00.002516	 Malloc-MB:0
+18	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::140	Time:00:00:00.002513	 Malloc-MB:0
+19	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::41	Time:00:00:00.002492	 Malloc-MB:0
+20	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::46	Time:00:00:00.002483	 Malloc-MB:0
+21	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::55	Time:00:00:00.002474	 Malloc-MB:0
+22	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::128	Time:00:00:00.002458	 Malloc-MB:0
+23	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::142	Time:00:00:00.002457	 Malloc-MB:0
+24	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::143	Time:00:00:00.002456	 Malloc-MB:0
+25	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::82	Time:00:00:00.002453	 Malloc-MB:0
+26	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::134	Time:00:00:00.002425	 Malloc-MB:0
+27	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::99	Time:00:00:00.002417	 Malloc-MB:0
+28	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::95	Time:00:00:00.002416	 Malloc-MB:0
+29	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::90	Time:00:00:00.002401	 Malloc-MB:0
+30	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::124	Time:00:00:00.002399	 Malloc-MB:0
+31	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::103	Time:00:00:00.002398	 Malloc-MB:0
+32	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::112	Time:00:00:00.002382	 Malloc-MB:0
+33	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::129	Time:00:00:00.002376	 Malloc-MB:0
+34	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::97	Time:00:00:00.002362	 Malloc-MB:0
+35	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::114	Time:00:00:00.002350	 Malloc-MB:0
+36	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::66	Time:00:00:00.002337	 Malloc-MB:0
+37	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::116	Time:00:00:00.002336	 Malloc-MB:0
+38	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::126	Time:00:00:00.002308	 Malloc-MB:0
+39	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::104	Time:00:00:00.002306	 Malloc-MB:0
+40	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::58	Time:00:00:00.002296	 Malloc-MB:0
+41	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::68	Time:00:00:00.002293	 Malloc-MB:0
+42	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::60	Time:00:00:00.002250	 Malloc-MB:0
+43	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::61	Time:00:00:00.002240	 Malloc-MB:0
+44	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::63	Time:00:00:00.002231	 Malloc-MB:0
+45	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::65	Time:00:00:00.002211	 Malloc-MB:0
+
+### configure_reset_propagation	Num_calls 1	Total_time 00:00:00.000052	Total malloc-M 0
+
+### configure_tag	Num_calls 108	Total_time 00:00:00.874347	Total malloc-M 5
+1	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/merge_commands.tcl::0	Time:00:00:00.051694	 Malloc-MB:4
+2	File:vc_lint.tcl::5	Time:00:00:00.016638	 Malloc-MB:0
+3	File:vc_lint.tcl::5	Time:00:00:00.015414	 Malloc-MB:0
+4	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::3	Time:00:00:00.015019	 Malloc-MB:0
+5	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::70	Time:00:00:00.012707	 Malloc-MB:0
+6	File:vc_lint.tcl::5	Time:00:00:00.012675	 Malloc-MB:0
+7	File:vc_lint.tcl::5	Time:00:00:00.012555	 Malloc-MB:0
+8	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::78	Time:00:00:00.010997	 Malloc-MB:0
+9	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::136	Time:00:00:00.010631	 Malloc-MB:0
+10	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::81	Time:00:00:00.010235	 Malloc-MB:0
+11	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::29	Time:00:00:00.010027	 Malloc-MB:0
+12	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::137	Time:00:00:00.009841	 Malloc-MB:0
+13	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::21	Time:00:00:00.009689	 Malloc-MB:0
+14	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::73	Time:00:00:00.009370	 Malloc-MB:0
+15	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::138	Time:00:00:00.009259	 Malloc-MB:0
+16	File:vc_lint.tcl::5	Time:00:00:00.009250	 Malloc-MB:0
+17	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::83	Time:00:00:00.009161	 Malloc-MB:0
+18	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::135	Time:00:00:00.009085	 Malloc-MB:0
+19	File:vc_lint.tcl::5	Time:00:00:00.008963	 Malloc-MB:0
+20	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::108	Time:00:00:00.008905	 Malloc-MB:0
+21	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::31	Time:00:00:00.008819	 Malloc-MB:0
+22	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::145	Time:00:00:00.008738	 Malloc-MB:0
+23	File:vc_lint.tcl::5	Time:00:00:00.008734	 Malloc-MB:0
+24	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::76	Time:00:00:00.008668	 Malloc-MB:0
+25	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::141	Time:00:00:00.008661	 Malloc-MB:0
+26	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::4	Time:00:00:00.008621	 Malloc-MB:0
+27	File:vc_lint.tcl::5	Time:00:00:00.008619	 Malloc-MB:0
+28	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::26	Time:00:00:00.008616	 Malloc-MB:0
+29	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::48	Time:00:00:00.008589	 Malloc-MB:0
+30	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::22	Time:00:00:00.008526	 Malloc-MB:0
+31	File:vc_lint.tcl::5	Time:00:00:00.008518	 Malloc-MB:0
+32	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::27	Time:00:00:00.008493	 Malloc-MB:0
+33	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::94	Time:00:00:00.008478	 Malloc-MB:0
+34	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::44	Time:00:00:00.008418	 Malloc-MB:0
+35	File:vc_lint.tcl::5	Time:00:00:00.008402	 Malloc-MB:0
+36	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::38	Time:00:00:00.008339	 Malloc-MB:0
+37	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::144	Time:00:00:00.008307	 Malloc-MB:0
+38	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::39	Time:00:00:00.008265	 Malloc-MB:0
+39	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::139	Time:00:00:00.008245	 Malloc-MB:0
+40	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::19	Time:00:00:00.008242	 Malloc-MB:0
+41	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::50	Time:00:00:00.008220	 Malloc-MB:0
+42	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::7	Time:00:00:00.008213	 Malloc-MB:0
+43	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::23	Time:00:00:00.008186	 Malloc-MB:0
+44	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::40	Time:00:00:00.008140	 Malloc-MB:0
+45	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::5	Time:00:00:00.008112	 Malloc-MB:0
+46	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::11	Time:00:00:00.008082	 Malloc-MB:0
+47	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::47	Time:00:00:00.008066	 Malloc-MB:0
+48	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::42	Time:00:00:00.007978	 Malloc-MB:0
+49	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::84	Time:00:00:00.007971	 Malloc-MB:0
+50	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::133	Time:00:00:00.007880	 Malloc-MB:0
+51	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::37	Time:00:00:00.007861	 Malloc-MB:0
+52	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::132	Time:00:00:00.007856	 Malloc-MB:0
+53	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::36	Time:00:00:00.007826	 Malloc-MB:0
+54	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::6	Time:00:00:00.007798	 Malloc-MB:0
+55	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::131	Time:00:00:00.007777	 Malloc-MB:0
+56	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::43	Time:00:00:00.007722	 Malloc-MB:0
+57	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::113	Time:00:00:00.007698	 Malloc-MB:0
+58	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::125	Time:00:00:00.007687	 Malloc-MB:0
+59	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::111	Time:00:00:00.007616	 Malloc-MB:0
+60	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::123	Time:00:00:00.007584	 Malloc-MB:0
+61	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::59	Time:00:00:00.007559	 Malloc-MB:0
+62	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::12	Time:00:00:00.007330	 Malloc-MB:0
+63	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::127	Time:00:00:00.007286	 Malloc-MB:0
+64	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::14	Time:00:00:00.007256	 Malloc-MB:0
+65	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::115	Time:00:00:00.007186	 Malloc-MB:0
+66	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::16	Time:00:00:00.007184	 Malloc-MB:0
+67	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::13	Time:00:00:00.007182	 Malloc-MB:0
+68	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::25	Time:00:00:00.006762	 Malloc-MB:0
+69	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::105	Time:00:00:00.006606	 Malloc-MB:0
+70	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::28	Time:00:00:00.006545	 Malloc-MB:0
+71	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::30	Time:00:00:00.006409	 Malloc-MB:0
+72	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::121	Time:00:00:00.006137	 Malloc-MB:0
+73	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::49	Time:00:00:00.006070	 Malloc-MB:0
+74	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::32	Time:00:00:00.006028	 Malloc-MB:0
+75	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::107	Time:00:00:00.005987	 Malloc-MB:0
+76	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::53	Time:00:00:00.005950	 Malloc-MB:0
+77	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::85	Time:00:00:00.005947	 Malloc-MB:0
+78	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::51	Time:00:00:00.005942	 Malloc-MB:0
+79	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::45	Time:00:00:00.005894	 Malloc-MB:0
+80	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::54	Time:00:00:00.005859	 Malloc-MB:0
+81	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::86	Time:00:00:00.005858	 Malloc-MB:0
+82	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::33	Time:00:00:00.005812	 Malloc-MB:0
+83	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::92	Time:00:00:00.005767	 Malloc-MB:0
+84	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::87	Time:00:00:00.005741	 Malloc-MB:0
+85	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::56	Time:00:00:00.005727	 Malloc-MB:0
+86	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::35	Time:00:00:00.005692	 Malloc-MB:0
+87	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::10	Time:00:00:00.005688	 Malloc-MB:0
+88	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::120	Time:00:00:00.005685	 Malloc-MB:0
+89	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::122	Time:00:00:00.005663	 Malloc-MB:0
+90	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::89	Time:00:00:00.005600	 Malloc-MB:0
+91	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::57	Time:00:00:00.005516	 Malloc-MB:0
+92	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::91	Time:00:00:00.005454	 Malloc-MB:0
+93	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::98	Time:00:00:00.005451	 Malloc-MB:0
+94	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::64	Time:00:00:00.005427	 Malloc-MB:0
+95	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::117	Time:00:00:00.005380	 Malloc-MB:0
+96	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::17	Time:00:00:00.005365	 Malloc-MB:0
+97	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::119	Time:00:00:00.005335	 Malloc-MB:0
+98	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::62	Time:00:00:00.005326	 Malloc-MB:0
+99	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::118	Time:00:00:00.005303	 Malloc-MB:0
+100	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::67	Time:00:00:00.005275	 Malloc-MB:0
+101	File:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/auxx/monet/tcl/GuideWare/block/initial_rtl/lint/lint_rtl.tcl::8	Time:00:00:00.005252	 Malloc-MB:0
+
+### define_violation	Num_calls 2	Total_time 00:00:02.080116	Total malloc-M -40
+1	File:vc_lint.tcl::5	Time:00:00:01.081005	 Malloc-MB:0
+2	File:vc_lint.tcl::5	Time:00:00:00.999111	 Malloc-MB:-40
+
+### elaborate	Num_calls 1	Total_time 00:00:03.339550	Total malloc-M 32
+1	File:vc_lint.tcl::11	Time:00:00:03.339550	 Malloc-MB:32
+
+### get_message_db_ptr	Num_calls 1	Total_time 00:00:00.000008	Total malloc-M 0
+
+### get_report_db_ptr	Num_calls 1	Total_time 00:00:00.000008	Total malloc-M 0
+
+### infer_setup	Num_calls 2	Total_time 00:00:00.046995	Total malloc-M 0
+1	File:vc_lint.tcl::13	Time:00:00:00.044335	 Malloc-MB:0
+2	File:vc_lint.tcl::13	Time:00:00:00.002660	 Malloc-MB:0
+
+### invalidate_report_cache	Num_calls 7	Total_time 00:00:00.020808	Total malloc-M 6
+1	File:vc_lint.tcl::5	Time:00:00:00.020529	 Malloc-MB:6
+
+### nschema_db_error_info	Num_calls 1	Total_time 00:00:00.000114	Total malloc-M 0
+
+### rename_tag	Num_calls 59	Total_time 00:00:00.668599	Total malloc-M -1
+1	File:vc_lint.tcl::5	Time:00:00:00.021206	 Malloc-MB:-1
+2	File:vc_lint.tcl::5	Time:00:00:00.018585	 Malloc-MB:0
+3	File:vc_lint.tcl::5	Time:00:00:00.018274	 Malloc-MB:0
+4	File:vc_lint.tcl::5	Time:00:00:00.017186	 Malloc-MB:0
+5	File:vc_lint.tcl::5	Time:00:00:00.016834	 Malloc-MB:0
+6	File:vc_lint.tcl::5	Time:00:00:00.016323	 Malloc-MB:0
+7	File:vc_lint.tcl::5	Time:00:00:00.015909	 Malloc-MB:0
+8	File:vc_lint.tcl::5	Time:00:00:00.014417	 Malloc-MB:0
+9	File:vc_lint.tcl::5	Time:00:00:00.013036	 Malloc-MB:0
+10	File:vc_lint.tcl::5	Time:00:00:00.012493	 Malloc-MB:0
+11	File:vc_lint.tcl::5	Time:00:00:00.012278	 Malloc-MB:0
+12	File:vc_lint.tcl::5	Time:00:00:00.012221	 Malloc-MB:0
+13	File:vc_lint.tcl::5	Time:00:00:00.011764	 Malloc-MB:0
+14	File:vc_lint.tcl::5	Time:00:00:00.011302	 Malloc-MB:0
+15	File:vc_lint.tcl::5	Time:00:00:00.011285	 Malloc-MB:0
+16	File:vc_lint.tcl::5	Time:00:00:00.010883	 Malloc-MB:0
+17	File:vc_lint.tcl::5	Time:00:00:00.010825	 Malloc-MB:0
+18	File:vc_lint.tcl::5	Time:00:00:00.010800	 Malloc-MB:0
+19	File:vc_lint.tcl::5	Time:00:00:00.010707	 Malloc-MB:0
+20	File:vc_lint.tcl::5	Time:00:00:00.010697	 Malloc-MB:0
+21	File:vc_lint.tcl::5	Time:00:00:00.010683	 Malloc-MB:0
+22	File:vc_lint.tcl::5	Time:00:00:00.010621	 Malloc-MB:0
+23	File:vc_lint.tcl::5	Time:00:00:00.010531	 Malloc-MB:0
+24	File:vc_lint.tcl::5	Time:00:00:00.010461	 Malloc-MB:0
+25	File:vc_lint.tcl::5	Time:00:00:00.010429	 Malloc-MB:0
+26	File:vc_lint.tcl::5	Time:00:00:00.010423	 Malloc-MB:0
+27	File:vc_lint.tcl::5	Time:00:00:00.010346	 Malloc-MB:0
+28	File:vc_lint.tcl::5	Time:00:00:00.010330	 Malloc-MB:0
+29	File:vc_lint.tcl::5	Time:00:00:00.010299	 Malloc-MB:0
+30	File:vc_lint.tcl::5	Time:00:00:00.010281	 Malloc-MB:0
+31	File:vc_lint.tcl::5	Time:00:00:00.010239	 Malloc-MB:0
+32	File:vc_lint.tcl::5	Time:00:00:00.010213	 Malloc-MB:0
+33	File:vc_lint.tcl::5	Time:00:00:00.010123	 Malloc-MB:0
+34	File:vc_lint.tcl::5	Time:00:00:00.010098	 Malloc-MB:0
+35	File:vc_lint.tcl::5	Time:00:00:00.010083	 Malloc-MB:0
+36	File:vc_lint.tcl::5	Time:00:00:00.010080	 Malloc-MB:0
+37	File:vc_lint.tcl::5	Time:00:00:00.010062	 Malloc-MB:0
+38	File:vc_lint.tcl::5	Time:00:00:00.010029	 Malloc-MB:0
+39	File:vc_lint.tcl::5	Time:00:00:00.010025	 Malloc-MB:0
+40	File:vc_lint.tcl::5	Time:00:00:00.009995	 Malloc-MB:0
+41	File:vc_lint.tcl::5	Time:00:00:00.009994	 Malloc-MB:0
+42	File:vc_lint.tcl::5	Time:00:00:00.009969	 Malloc-MB:0
+43	File:vc_lint.tcl::5	Time:00:00:00.009955	 Malloc-MB:0
+44	File:vc_lint.tcl::5	Time:00:00:00.009940	 Malloc-MB:0
+45	File:vc_lint.tcl::5	Time:00:00:00.009932	 Malloc-MB:0
+46	File:vc_lint.tcl::5	Time:00:00:00.009848	 Malloc-MB:0
+47	File:vc_lint.tcl::5	Time:00:00:00.009830	 Malloc-MB:0
+48	File:vc_lint.tcl::5	Time:00:00:00.009820	 Malloc-MB:0
+49	File:vc_lint.tcl::5	Time:00:00:00.009819	 Malloc-MB:0
+50	File:vc_lint.tcl::5	Time:00:00:00.009809	 Malloc-MB:0
+51	File:vc_lint.tcl::5	Time:00:00:00.009764	 Malloc-MB:0
+52	File:vc_lint.tcl::5	Time:00:00:00.009760	 Malloc-MB:0
+53	File:vc_lint.tcl::5	Time:00:00:00.009737	 Malloc-MB:0
+54	File:vc_lint.tcl::5	Time:00:00:00.009733	 Malloc-MB:0
+55	File:vc_lint.tcl::5	Time:00:00:00.009728	 Malloc-MB:0
+56	File:vc_lint.tcl::5	Time:00:00:00.009695	 Malloc-MB:0
+57	File:vc_lint.tcl::5	Time:00:00:00.009659	 Malloc-MB:0
+58	File:vc_lint.tcl::5	Time:00:00:00.009630	 Malloc-MB:0
+59	File:vc_lint.tcl::5	Time:00:00:00.009601	 Malloc-MB:0
+
+### report_lint	Num_calls 1	Total_time 00:00:02.005192	Total malloc-M 8
+1	File:vc_lint.tcl::15	Time:00:00:02.005192	 Malloc-MB:8
+
+### restore_session	Num_calls 1	Total_time 00:00:00.000064	Total malloc-M 0
+
+ ****************************Shell commands Recording************************
+exit

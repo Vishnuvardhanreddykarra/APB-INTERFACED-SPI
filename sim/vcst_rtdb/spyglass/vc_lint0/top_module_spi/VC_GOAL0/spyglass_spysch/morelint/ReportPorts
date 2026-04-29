@@ -1,0 +1,16 @@
+SCHEMA@@PName@@Dir@@Msb@@Lsb@@Desc@@DU@@DU_BBOX
+VALUE@@pclk@@INPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@presetn@@INPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@paddr_i@@INPUT@@2@@0@@-@@top_module_spi@@No
+VALUE@@pwrite_i@@INPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@psel_i@@INPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@penable_i@@INPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@pwdata_i@@INPUT@@7@@0@@-@@top_module_spi@@No
+VALUE@@miso_i@@INPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@ss_o@@OUTPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@sclk_o@@OUTPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@spi_interrupt_request_o@@OUTPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@mosi_o@@OUTPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@prdata_o@@OUTPUT@@7@@0@@-@@top_module_spi@@No
+VALUE@@pready_o@@OUTPUT@@0@@0@@-@@top_module_spi@@No
+VALUE@@pslverr_o@@OUTPUT@@0@@0@@-@@top_module_spi@@No

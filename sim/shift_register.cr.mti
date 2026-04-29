@@ -1,0 +1,8 @@
+/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/shift_register_tb.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/shift_register_tb.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module shift_register_tb
+
+Top level modules:
+	shift_register_tb
+
+} {} {}}

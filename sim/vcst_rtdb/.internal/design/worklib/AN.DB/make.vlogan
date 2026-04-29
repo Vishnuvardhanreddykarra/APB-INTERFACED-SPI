@@ -1,0 +1,32 @@
+
+VLOGAN	= vlogan
+VLOGAN_OPT	= -kdb=common_elab +v2k +incdir+./ -skip_translate_body +define+SYNTHESIS -full64 -full64
+
+all :		_VCSgd_HSrHdb_1.db \
+	_VCSgd_ZYzV4d_1.db \
+	_VCSgd_WKtLxe_1.db \
+	_VCSgd_IPDFoe_1.db \
+	_VCSgd_F4151b_1.db \
+
+
+
+_VCSgd_HSrHdb_1.db :	./../rtl/top_module_spi.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/top_module_spi.v
+
+
+_VCSgd_ZYzV4d_1.db :	./../rtl/APB_slave_interface.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/APB_slave_interface.v
+
+
+_VCSgd_WKtLxe_1.db :	./../rtl/shift_register.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/shift_register.v
+
+
+_VCSgd_IPDFoe_1.db :	./../rtl/slave_select.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/slave_select.v
+
+
+_VCSgd_F4151b_1.db :	./../rtl/serial_clock_generator.v 
+		${VLOGAN}  ${VLOGAN_OPT} ./../rtl/serial_clock_generator.v
+
+

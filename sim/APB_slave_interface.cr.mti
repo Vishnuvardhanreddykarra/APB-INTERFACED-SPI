@@ -1,0 +1,43 @@
+/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module top_module_spi
+
+Top level modules:
+	top_module_spi
+
+} {} {}} /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/top_module_spi_tb.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/top_module_spi_tb.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module top_module_spi_tb
+
+Top level modules:
+	top_module_spi_tb
+
+} {} {}} /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module APB_slave_interface
+
+Top level modules:
+	APB_slave_interface
+
+} {} {}} /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module serial_clock_generator
+
+Top level modules:
+	serial_clock_generator
+
+} {} {}} /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module shift_register
+
+Top level modules:
+	shift_register
+
+} {} {}} /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v {1 {vlog -work work -vopt -stats=none /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v
+QuestaSim-64 vlog 2022.1_2 Compiler 2022.04 Apr  2 2022
+-- Compiling module slave_select
+
+Top level modules:
+	slave_select
+
+} {} {}}

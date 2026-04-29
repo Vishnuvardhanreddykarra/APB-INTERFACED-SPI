@@ -1,0 +1,156 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2022.1_2 2022.04, Apr  2 2022
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl
+T_opt
+!s110 1775706287
+VSMX>E7C`jd30H?[81bojc0
+04 17 4 work top_module_spi_tb fast 0
+=1-208810b9d0a7-69d720ae-f2d5b-27cd04
+R0
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2022.1_2;75
+vAPB_slave_interface
+Z3 !s110 1775706262
+!i10b 1
+!s100 ]L]3TgDVCOaZzaPAVQ2^a2
+IRM?dlHcOg7SZSH<Q:dcC_0
+R1
+w1775635373
+8/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v
+F/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v
+!i122 5
+L0 1 326
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2022.1_2;75
+r1
+!s85 0
+31
+Z6 !s108 1775706262.000000
+!s107 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v|
+!i113 0
+Z7 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@a@p@b_slave_interface
+vserial_clock_generator
+R3
+!i10b 1
+!s100 [SiO3;3FW7G=EX[W9PJb[1
+I=R2:;hab[MhHzDOQaYa_S1
+R1
+w1775636595
+8/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v
+F/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v
+!i122 4
+L0 1 142
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v|
+!i113 0
+R7
+R2
+vshift_register
+R3
+!i10b 1
+!s100 >]J@2?[=oL4S9[EBiKfFi2
+I>h[3;ja]UIkUL3_H>fh6U1
+R1
+w1775638765
+8/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v
+F/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v
+!i122 3
+L0 1 220
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v|
+!i113 0
+R7
+R2
+vslave_select
+Z8 !s110 1775706261
+!i10b 1
+!s100 z;OhbXPZ1BE[ZkE?gz9ng2
+I?<_Mg7DL:e`g?0Y6c^A0=3
+R1
+w1775578136
+8/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v
+F/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v
+!i122 2
+L0 1 101
+R4
+R5
+r1
+!s85 0
+31
+Z9 !s108 1775706261.000000
+!s107 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v|
+!i113 0
+R7
+R2
+vtop_module_spi
+R8
+!i10b 1
+!s100 M`f@QQ^3C9?Uh49L6X4Uc1
+I0i36zKggU@JzGkk`C4Oc=2
+R1
+w1775578212
+8/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v
+F/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v
+!i122 1
+L0 1 36
+R4
+R5
+r1
+!s85 0
+31
+R9
+!s107 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v|
+!i113 0
+R7
+R2
+vtop_module_spi_tb
+!s110 1775706263
+!i10b 1
+!s100 ]aOm?@?JV0]h@EI38zK0W2
+I3k`3V;HhiRzQ<^[64TEjK0
+R1
+w1775645494
+8/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/top_module_spi_tb.v
+F/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/top_module_spi_tb.v
+!i122 6
+L0 2 123
+R4
+R5
+r1
+!s85 0
+31
+!s108 1775706263.000000
+!s107 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/top_module_spi_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/tb/top_module_spi_tb.v|
+!i113 0
+R7
+R2

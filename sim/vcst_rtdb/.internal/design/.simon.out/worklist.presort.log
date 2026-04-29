@@ -1,0 +1,5 @@
+0::top_module_spi::0
+1::serial_clock_generator::0
+2::slave_select::0
+3::shift_register::0
+4::APB_slave_interface::0

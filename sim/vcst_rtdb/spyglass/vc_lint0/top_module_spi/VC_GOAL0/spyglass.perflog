@@ -1,0 +1,831 @@
+##perflog_version  : 1.0
+##spyglass_version : SpyGlass_vT-2022.06 (May 30 2022)
+#
+##system   : Linux mavenserver-RH3 4.18.0-553.115.1.el8_10.x86_64 #1 SMP Mon Mar 23 06:03:38 EDT 2026 x86_64
+##cwd    : /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/sim
+##args   : -mSpyGlass::Compatibility::v2_7_3 \
+             -mSpyGlass::Compatibility::v2_7_3 \
+             -mSpyGlass::Compatibility::v2_7_3 \
+             -nl \
+             -batch \
+             -top 'top_module_spi' \
+             -lib dware /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dware/lib \
+             -lib gtech /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dw/gtech/lib \
+             -lib dw01 /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dw/dw01/lib \
+             -lib dw02 /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dw/dw02/lib \
+             -lib dw03 /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dw/dw03/lib \
+             -lib dw04 /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dw/dw04/lib \
+             -lib dw05 /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dw/dw05/lib \
+             -lib dw06 /home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/packages/DW/linux64/packages/dw/dw06/lib \
+             -lib WORK /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/sim/vcst_rtdb/spyglass/vc_lint0/top_module_spi/WORK \
+             -rules='STARC05-2.10.1.4b,STARC05-2.10.1.4a,STARC05-2.3.1.2c,STARC05-2.1.3.1,STARC05-2.1.6.5,STARC05-2.11.3.1,STARC05-2.3.3.1,STARC05-2.10.3.2a,STARC05-2.10.2.3,STARC05-2.3.1.6,STARC05-2.3.1.5b,STARC05-2.2.3.3,STARC05-2.1.5.3,STARC05-2.1.4.5,sim_race02,NoXInCase-ML,ParamWidthMismatch-ML,NoAssignX-ML,PragmaComments-ML,ReportPortInfo-ML,W528,W505,W467,W424,W421,W398,W293,W287b,W287a,W240,W71,W110a,mixedsenselist,W416,W292,W156,W123,W122,W116,W422,W502,W499,W486,W481b,W481a,W480,W426,W415a,W362,W352,W337,W317,W289,W263,W224,W218,W216,W215,W66,W19,W496b,W496a,W110,bothedges,badimplicitSM4,badimplicitSM2,badimplicitSM1,W442f,W442c,W442b,W442a,W339a' \
+             -wdir '/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/sim/vcst_rtdb/spyglass/vc_lint0/top_module_spi/VC_GOAL0' \
+             -mixed \
+             -policy='lint,morelint,simulation,starc2005' \
+             +incdir+./+ \
+             -noreport \
+             --perflog \
+             -allow_non_lrm \
+             --goal_info 'VC_GOAL0@' \
+             -use_vcs_compile \
+             -projectwdir '/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/sim/vcst_rtdb/spyglass/vc_lint0' \
+             -templatedir '/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/sim/vcst_rtdb/spyglass' \
+             -check_celldefine \
+             --template_info 'VC_GOAL0' \
+             -prefer_tech_lib \
+             -ignore_pgpin 'true' \
+             --disable_sgom_db \
+             -disable_html_report 'html,datasheet,dashboard' \
+             -allow_module_override \
+             -allow_celldefine_as_top \
+             -suppress_verilog_rules 'W505,W467,W424,W293,W422,W481b,W481a,W426,W289,W218,W216,W215,W66,bothedges,badimplicitSM4,badimplicitSM2,badimplicitSM1,W442f,W442c,W442b,W442a' \
+             -existing_vir_dump_path '/home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/sim/vcst_rtdb/.internal/design/' \
+             -enable_generate_label_naming \
+             -enable_detailed_hierarchy \
+             --disable_internal_waivers_gen \
+             -check_static_value=no \
+             -checkfullbus=W240,W528 \
+             -checkfullrecord=W123,W240,W528 \
+             -checkfullstruct=no \
+             -disable_rtl_deadcode=no \
+             -filter_mark_open=no \
+             -handle_shift_op=no \
+             -ignoreModuleInstance=yes \
+             -no_strict=no \
+             -nocheckoverflow='STARC05-2.1.3.1,STARC05-2.10.3.2a,W110,W116,W263,W362,W416,W486' \
+             -report_only_from_one_hierarchy=no \
+             -strict=no \
+             -use_lrm_width=no \
+             -64bit 
+#
+## Table-I : Incremental memory and time data for individual events
+## Short explanation of different columns follows:
+## -----------------------------------------------
+## Policy              --> name of the policy
+## Event               --> mostly it's a rule, but in some of the cases it may refer
+##                         to a particular event. e.g., SGOM population
+## Lang                --> language corresponding to <Event>
+##                   [VV=mixed VE=verilog VH=vhdl]
+## StartPeak           --> peak memory(in KB) at the start of the <Event>
+## StartHeap           --> cumulative heap memory(in KB) at the start of the <Event>
+## StartMem            --> cumulative memory(in KB) at the start of the <Event>
+## StartRSS            --> cumulative RSS/RAM memory(in KB) at the start of the <Event>
+## StartSwap           --> cumulative Swap memory(in KB) at the start of the <Event>
+## StartPeakRSS        --> Peak RSS/RAM memory(in KB) at the start of the <Event>
+## IncrMem             --> memory(in KB) consumed by <Event>
+## IncrHeap            --> increase in peak memory(in KB) during <Event>
+## EndHeap             --> cumulative heap memory(in KB) at the end of the <Event>
+## EndPeak             --> peak memory(in KB) at the end of the <Event>
+## EndRSS              --> cumulative RSS/RAM memory(in KB) at the end of the <Event>
+## EndSwap             --> cumulative Swap memory(in KB) at the end of the <Event>
+## EndPeakRSS          --> Peak RSS/RAM memory(in KB) at the end of the <Event>
+## EndPeakRSS+EndSwap  --> Peak RSS/RAM + Swap memory(in KB) at the end of the <Event>
+## IncrCpuTime    --> cpu time(in seconds) taken by <Event>
+## IncrClkTime    --> the elapsed time (in seconds) taken by <Event>
+## Type           --> if <Event> is a rule, then it denotes 'rule-type',
+##                   else it is 'NONE'
+## Msg            --> mostly it'll be name of the design unit, sometimes it
+##                   may denote number of design units present in the design
+##
+## Description: All the rows of Table-I begin with a 'i ' so that scripts
+##       can filter the incremental table data and distinguish
+##       them from the data of Table-II.
+##
+## Please note that some entries of Table-I can come after Table-II entries
+## You can distinguish it with the rows begin with a 'i ' 
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------#
+#Policy     Event               Lang  StartPeak StartHeap StartMem StartRSS StartSwap StartPeakRSS  IncrMem  IncrHeap EndHeap EndPeak EndRSS EndSwap EndPeakRSS EndPeakRSS+EndSwap  IncrCpuTime  IncrClkTime Type:Msg #
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------#
+i SpyGlass    SG.COPYRULES             VV  855324  855324  213248  381720       0         381720    17512.0   18968  874292  874292  400728       0    400728          400728          0.26         0.27 NONE:
+i SpyGlass    SG.PERL.Init             VV  850048  821016  158912  365480       0         378884    71872.0   53276  874292  874292  400728       0    400728          400728          1.97         1.87 ID:2
+i lint        Prereqs_RTLSchematic.Init VE  875004  875004  233456  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    DetectTopDesignUnits.Init VV  875004  875004  233456  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 RTLALLDULIST:
+i SpyGlass    InfoAnalyzeBBox.Init     VV  875004  875004  233456  401456       0         401456       16.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    WarnAnalyzeBBox.Init     VV  875004  875004  233440  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    ErrorAnalyzeBBox.Init    VV  875004  875004  233440  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    FatalAnalyzeBBox.Init    VV  875004  875004  233440  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    AnalyzeBBox.Init         VV  875004  875004  233440  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    SortVhdlFiles.Init       VH  875004  875004  233440  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    ElabSummary.Init         VV  875004  875004  233440  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    InfoSglibVersionSummary.Init VV  875004  875004  233440  401456       0         401456       16.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    FatalSglibVersionSummary.Init VV  875004  875004  233456  401456       0         401456        0.0       0  875004  875004  401456       0    401456          401456          0.00         0.00 SETUP:
+i SpyGlass    GenerateConfMap.Init     VH  875332  875332  233816  401960       0         401960      -32.0       0  875332  875332  401960       0    401960          401960          0.00         0.00 RTLALLDULIST:
+i SpyGlass    SGDC_memorywritepin04.Init VV  875396  875396  233824  402284       0         402284       40.0       0  875396  875396  402284       0    402284          402284          0.00         0.00 RTLALLDULIST:
+i SpyGlass    SGDC_require_path03.Init VV  875396  875396  233896  402284       0         402284      -32.0       0  875396  875396  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_require_value03.Init VV  875460  875460  233872  402284       0         402284       32.0       0  875460  875460  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_reset02.Init        VV  875460  875460  233904  402284       0         402284        8.0       0  875460  875460  402284       0    402284          402284          0.00         0.00 RTLALLDULIST:
+i SpyGlass    SGDC_reset03.Init        VV  875460  875460  233912  402284       0         402284        0.0       0  875460  875460  402284       0    402284          402284          0.00         0.00 RTLALLDULIST:
+i SpyGlass    SGDC_voltagedomain05.Init VV  875524  875524  233992  402284       0         402284        8.0       0  875524  875524  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_voltagedomain06.Init VV  875524  875524  233968  402284       0         402284        0.0       0  875524  875524  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_voltagedomain07.Init VV  875524  875524  233968  402284       0         402284        8.0       0  875524  875524  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_powerdomainoutputs02.Init VV  875524  875524  233976  402284       0         402284        8.0       0  875524  875524  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_supply01.Init       VV  875524  875524  233984  402284       0         402284        0.0       0  875524  875524  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_fifo01.Init         VV  875524  875524  233992  402284       0         402284        0.0       0  875524  875524  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_set_case_analysis_LC.Init VV  875588  875588  234008  402284       0         402284       32.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_power_data01.Init   VV  875588  875588  234048  402284       0         402284        8.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_ungroup01.Init      VV  875588  875588  234056  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    _abstractPortSGDC.Init   VV  875588  875588  234056  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port03.Init VV  875588  875588  234064  402284       0         402284      -32.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port04.Init VV  875588  875588  234032  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port05.Init VV  875588  875588  234032  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port06.Init VV  875588  875588  234032  402284       0         402284        8.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port07.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port08.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port10.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port11.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port12.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port13.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port14.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port15.Init VV  875588  875588  234040  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port18.Init VV  875588  875588  234048  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port21.Init VV  875588  875588  234048  402284       0         402284        0.0       0  875588  875588  402284       0    402284          402284          0.00         0.00 SETUP:
+i SpyGlass    STX_VH_437.Init          VH  875652  875652  234088  402608       0         402608       32.0       0  875652  875652  402608       0    402608          402608          0.00         0.00 SETUP:
+i SpyGlass    sdc_init_rule.Init       VV  875716  875716  234152  402608       0         402608       32.0       0  875716  875716  402608       0    402608          402608          0.00         0.00 SETUP:
+i SpyGlass    HdlLibDuCheck_01.Init    VV  875844  875844  234304  402872       0         402872       16.0      64  875908  875908  402872       0    402872          402872          0.00         0.00 SETUP:
+i SpyGlass    HdlLibDuCheck_02.Init    VV  875908  875908  234352  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 SETUP:
+i SpyGlass    HdlLibDuCheck_03.Init    VV  875908  875908  234352  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 SETUP:
+i lint        PrereqRCAUsage.Init      VE  875908  875908  234368  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W110.Init                VE  875908  875908  234368  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W122.Init                VE  875908  875908  234368  402872       0         402872       32.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W496a.Init               VE  875908  875908  234368  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W496b.Init               VE  875908  875908  234368  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W19.Init                 VE  875908  875908  234368  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W66.Init                 VE  875908  875908  234368  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W116.Init                VE  875908  875908  234368  402872       0         402872        0.0       0  875908  875908  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W123.Init                VE  875908  875908  234368  402872       0         402872       40.0      64  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W156.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W215.Init                VE  875972  875972  234440  402872       0         402872        8.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W216.Init                VE  875972  875972  234416  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W218.Init                VE  875972  875972  234416  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W224.Init                VE  875972  875972  234424  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W263.Init                VE  875972  875972  234424  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W289.Init                VE  875972  875972  234424  402872       0         402872       16.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W317.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W337.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W416.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W352.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W362.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W415a.Init               VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W422.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W426.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W480.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W481a.Init               VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W481b.Init               VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W486.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W499.Init                VE  875972  875972  234440  402872       0         402872        0.0       0  875972  875972  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W502.Init                VE  875972  875972  234440  402872       0         402872       32.0      64  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W116.Init                VH  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W122.Init                VH  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W123.Init                VH  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W71.Init                 VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W240.Init                VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W240.Init                VH  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W287a.Init               VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W287b.Init               VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W293.Init                VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W293.Init                VH  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W398.Init                VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W421.Init                VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 RTLDULIST:
+i lint        W424.Init                VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W467.Init                VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W505.Init                VE  876036  876036  234504  402872       0         402872        0.0       0  876036  876036  402872       0    402872          402872          0.00         0.00 ELABDU:
+i lint        W528.Init                VE  876036  876036  234504  402872       0         402872     1376.0    1344  877380  877380  405732       0    405732          405732          0.00         0.00 ELABDU:
+i lint        W528.Init                VH  877380  877380  235848  405732       0         405732      608.0     576  877956  877956  406260       0    406260          406260          0.00         0.00 ELABDU:
+i lint        PrereqLEXRCA.Init        VE  877956  877956  236424  406260       0         406260        0.0       0  877956  877956  406260       0    406260          406260          0.00         0.00 LEXICAL:
+i morelint    Prereqs_ConstantInput-ML.Init VH  877956  877956  236424  406260       0         406260        0.0       0  877956  877956  406260       0    406260          406260          0.00         0.00 ELABDU:
+i morelint    ReportPortInfo-ML.Init   VV  877956  877956  236424  406260       0         406260       96.0     128  878084  878084  406260       0    406260          406260          0.00         0.00 LEXICAL:
+i morelint    PragmaComments-ML.Init   VH  878084  878084  236552  406260       0         406260        8.0    1152  879236  879236  407376       0    407376          407376          0.00         0.00 LEXICAL:
+i morelint    NoAssignX-ML.Init        VE  879236  879236  236560  407376       0         407376        0.0       0  879236  879236  407376       0    407376          407376          0.00         0.00 ELABDU:
+i morelint    ParamWidthMismatch-ML.Init VE  879236  879236  236560  407376       0         407376        0.0       0  879236  879236  407376       0    407376          407376          0.00         0.00 ELABDU:
+i morelint    NoXInCase-ML.Init        VH  879236  879236  236560  407376       0         407376        0.0       0  879236  879236  407376       0    407376          407376          0.00         0.00 ELABDU:
+i simulation  sim_race02.Init          VE  879236  879236  236560  407376       0         407376        0.0       0  879236  879236  407376       0    407376          407376          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.1.3.1.Init     VE  879236  879236  236560  407376       0         407376        8.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.10.1.4a.Init   VE  879236  879236  236568  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.10.1.4b.Init   VE  879236  879236  236568  407888       0         407888        8.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i SpyGlass    RtlDesignInfo.Init       VV  879236  879236  236576  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 RTLALLDULIST:
+i starc2005   STARC05-2.1.4.5.Init     VE  879236  879236  236576  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.1.5.3.Init     VE  879236  879236  236576  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.2.3.3.Init     VE  879236  879236  236576  407888       0         407888       16.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.3.1.5b.Init    VE  879236  879236  236592  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 RTLDULIST:
+i starc2005   STARC05-2.3.3.1.Init     VE  879236  879236  236592  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 RTLDULIST:
+i starc2005   STARC05-2.10.2.3.Init    VE  879236  879236  236592  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.10.3.2a.Init   VE  879236  879236  236592  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.11.3.1.Init    VE  879236  879236  236592  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.11.3.1.Init    VH  879236  879236  236592  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 RTLDULIST:
+i SpyGlass    SG.WAIVEREAD             VV  879236  879236  236608  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 NONE:
+i SpyGlass    SG.WAIVEREAD             VV  879236  879236  236608  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 NONE:
+i SpyGlass    SG.CONSTRREAD            VV  879236  879236  236608  407888       0         407888        0.0       0  879236  879236  407888       0    407888          407888          0.00         0.00 NONE:
+i SpyGlass    SG.SGOM                  VV  879236  879236  236728  407888       0         407888     2376.0    2016  881252  881252  407888       0    407888          407888          0.00         0.00 NONE:/home/cad/eda/SYNOPSYS/VC_SPYGLASS_2022/vc_static/T-2022.06/SG_COMPAT/SPYGLASS_HOME/auxi/gates/rtlc.prim.slf.lib
+i SpyGlass    PrecompileLibCheck01     VV  881252  881252  229320  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    PrecompileLibCheck02     VV  881252  881252  229320  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    PrecompileLibCheck03     VV  881252  881252  229320  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    PrecompileLibCheck04     VV  881252  881252  229320  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    AbstractInterface        VV  881252  881252  229320  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_assume_path01       VV  881252  881252  229320  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_sdcschema02         VV  881252  881252  229320  407888       0         407888       32.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_clock05             VV  881252  881252  229352  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_clock09             VV  881252  881252  229352  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_force_ta05          VV  881252  881252  229352  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_require_path03      VV  881252  881252  229352  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_require_value03     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_voltagedomain05     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_voltagedomain06     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_voltagedomain07     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_powerdomainoutputs02 VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_supply01            VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive01             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive02             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive03             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive04             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive05             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive06             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive07             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive08             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive09             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive10             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive11             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive12             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive13             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive21             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive22             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive30             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive32             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive33             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive36             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive38             VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_fifo01              VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_libgroup01          VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_libgroup02          VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_libgroup04          VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_power_data01        VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_ungroup01           VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port06     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port14     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port15     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port18     VV  881252  881252  229360  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    sdc_init_rule            VV  881252  881252  229360  407888       0         407888       80.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    CMD_ignorelibs01         VV  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    ReportRuleNotRun         VV  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.01         0.01 SETUP:
+i lint        W442a                    VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        W442b                    VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        W442c                    VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        W442f                    VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        mixedsenselist           VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        badimplicitSM1           VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        badimplicitSM2           VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        badimplicitSM4           VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        bothedges                VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i lint        W421                     VH  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i morelint    PragmaComments-ML        VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i starc2005   STARC05-2.3.1.2c         VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i starc2005   STARC05-2.1.6.5          VE  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SG.INCRPCVALIDATE        VV  881252  881252  229440  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 NONE:LibHdlFiles
+i SpyGlass    ReportStopSummary        VV  881252  881252  229664  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    ReportIgnoreSummary      VV  881252  881252  229664  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    VCSRunSummary            VV  881252  881252  229664  407888       0         407888        0.0       0  881252  881252  407888       0    407888          407888          0.00         0.00 SETUP:
+i SpyGlass    SG.HDLPARSEINPUT         VV 1019880 1019844  370792  422260       0         422260        0.0       0 1019844 1019880  422260       0    422260          422260          0.00         0.00 NONE:
+i SpyGlass    SG.HDLPARSE              VV 1019880 1019844  370792  422260       0         422260    65624.0   65552 1085396 1085396  422260       0    422260          422260          0.00         0.00 NONE:0
+i SpyGlass    SG.SETVCSLIB             VE 1085396 1085396  436416  422260       0         422260      688.0       0 1085396 1085396  422260       0    422260          422260          0.00         0.00 NONE:WORK
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502808  424308       0         424308        0.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:dware
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502808  424308       0         424308        0.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:gtech
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502808  424308       0         424308        0.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:dw01
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502808  424308       0         424308       16.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:dw02
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502824  424308       0         424308       32.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:dw03
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502856  424308       0         424308        0.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:dw04
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502856  424308       0         424308        8.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:dw05
+i SpyGlass    SG.SETVCSLIB             VE 1150948 1150948  502864  424308       0         424308        0.0       0 1150948 1150948  424308       0    424308          424308          0.00         0.00 NONE:dw06
+i SpyGlass    SG.VIRLOAD               VE 1150948 1150948  502864  424308       0         424308       64.0       0 1150948 1150948  427436       0    427436          427436          0.01         0.00 NONE:top_module_spi
+i SpyGlass    SG.VIR2VE                VE 1150948 1150948  502928  427436       0         427436       16.0       0 1150948 1150948  427436       0    427436          427436          0.00         0.00 NONE:top_module_spi
+i SpyGlass    SG.VIRLOAD               VE 1150948 1150948  502944  427436       0         427436        8.0       0 1150948 1150948  427436       0    427436          427436          0.00         0.00 NONE:serial_clock_generator
+i SpyGlass    SG.VIR2VE                VE 1150948 1150948  502952  427436       0         427436        0.0       0 1150948 1150948  430936       0    430936          430936          0.00         0.00 NONE:serial_clock_generator
+i SpyGlass    SG.VIRLOAD               VE 1150948 1150948  502952  430936       0         430936        8.0       0 1150948 1150948  430936       0    430936          430936          0.00         0.00 NONE:slave_select
+i SpyGlass    SG.VIR2VE                VE 1150948 1150948  502960  430936       0         430936        0.0       0 1150948 1150948  430936       0    430936          430936          0.00         0.00 NONE:slave_select
+i SpyGlass    SG.VIRLOAD               VE 1150948 1150948  502960  430936       0         430936       32.0       0 1150948 1150948  430936       0    430936          430936          0.00         0.00 NONE:shift_register
+i SpyGlass    SG.VIR2VE                VE 1150948 1150948  502992  430936       0         430936        0.0       0 1150948 1150948  430936       0    430936          430936          0.00         0.00 NONE:shift_register
+i SpyGlass    SG.VIRLOAD               VE 1150948 1150948  502992  430936       0         430936       64.0       0 1150948 1150948  430936       0    430936          430936          0.00         0.00 NONE:APB_slave_interface
+i SpyGlass    SG.VIR2VE                VE 1150948 1150948  503056  430936       0         430936        8.0       0 1150948 1150948  430936       0    430936          430936          0.00         0.00 NONE:APB_slave_interface
+i SpyGlass    SG.ELAB                  VV 1085396 1085396  437104  422260       0         422260    65968.0   65552 1150948 1150948  431920       0    431920          431920          0.01         0.00 NONE:
+i SpyGlass    SG.RTLSEMCHECK           VV 1150948 1150948  503072  431920       0         431920       24.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.HDL_SET_DU_ATTR       VV 1150948 1150948  501312  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    ElabSummary              VV 1150948 1150948  501312  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.01         0.00 SETUP:
+i SpyGlass    DumpDesignFilesForVCS    VV 1150948 1150948  501312  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    ReportCheckDataSummary   VV 1150948 1150948  501312  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SG.BBEng                 VV 1150948 1150948  501312  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 sgAnalyzeBBOnElab:
+i SpyGlass    SG.SDEDATA(files)        VV 1150948 1150948  501320  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.SDEDATA(files_inactive) VV 1150948 1150948  501320  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.SDEDATA(span)         VV 1150948 1150948  501320  431920       0         431920       16.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.SDEDATA(greybox)      VV 1150948 1150948  501336  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.WAIVE(StopModules)    VV 1150948 1150948  502960  431920       0         431920      -56.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.CACHEWAIVERS          VV 1150948 1150948  502912  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.AUTO_MIG_WAIVERS      VV 1150948 1150948  502912  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ID:2
+i SpyGlass    SGDC_waive37             VV 1150948 1150948  502912  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i SpyGlass    SG.HIERWAIVERS           VV 1150948 1150948  502912  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    DetectTopDesignUnits     VV 1150948 1150948  502912  431920       0         431920        8.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLALLDULIST:5
+i SpyGlass    SG.SGDCCHECK             VV 1150948 1150948  502984  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SGDC_testmode03          VV 1150948 1150948  502984  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SG.POST_PROCESS_CONSTR   VV 1150948 1150948  502984  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SG.DECOMPILE_SGDC        VV 1150948 1150948  502984  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 NONE:
+i SpyGlass    SGDC_memorywritepin04.Exit VV 1150948 1150948  502944  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLALLDULIST:
+i SpyGlass    SGDC_require_path03.Exit VV 1150948 1150948  502912  431920       0         431920       -8.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_require_value03.Exit VV 1150948 1150948  502904  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_reset02.Exit        VV 1150948 1150948  502896  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLALLDULIST:
+i SpyGlass    SGDC_reset03.Exit        VV 1150948 1150948  502896  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLALLDULIST:
+i SpyGlass    SGDC_voltagedomain05.Exit VV 1150948 1150948  502808  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_voltagedomain06.Exit VV 1150948 1150948  502808  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_voltagedomain07.Exit VV 1150948 1150948  502808  431920       0         431920       -8.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_powerdomainoutputs02.Exit VV 1150948 1150948  502800  431920       0         431920       -8.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_supply01.Exit       VV 1150948 1150948  502792  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_fifo01.Exit         VV 1150948 1150948  502792  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_power_data01.Exit   VV 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_ungroup01.Exit      VV 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port06.Exit VV 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port14.Exit VV 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port15.Exit VV 1150948 1150948  502744  431920       0         431920       -8.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    SGDC_abstract_port18.Exit VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 SETUP:
+i SpyGlass    ReportObsoletePragmas    VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLALLDULIST:5
+i SpyGlass    HdlLibDuCheck            VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLALLDULIST:5
+i SpyGlass    RtlDesignInfo            VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLALLDULIST:5
+i lint        W339a                    VE 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDU:top_module_spi
+i lint        W339a                    VE 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDU:APB_slave_interface
+i lint        W339a                    VE 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDU:shift_register
+i lint        W339a                    VE 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDU:slave_select
+i lint        W339a                    VE 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDU:serial_clock_generator
+i SpyGlass    CheckCelldefine          VE 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i SpyGlass    SGDC_waive23             VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i SpyGlass    SGDC_waive26             VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i SpyGlass    SGDC_waive27             VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i SpyGlass    SGDC_waive29             VV 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W317                     VE 1150948 1150948  502736  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W422                     VE 1150948 1150948  502736  431920       0         431920        8.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W426                     VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W480                     VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W481a                    VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W481b                    VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W287b                    VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W421                     VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i morelint    Prereqs_CheckTimeUnitandPrecision-ML VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i starc2005   STARC05-2.3.1.5b         VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i starc2005   STARC05-2.3.3.1          VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 RTLDULIST:5
+i lint        W110                     VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W122                     VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W496a                    VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W496b                    VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W19                      VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W66                      VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W116                     VE 1150948 1150948  502744  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W123                     VE 1150948 1150948  502744  431920       0         431920       16.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W156                     VE 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W215                     VE 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W216                     VE 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W218                     VE 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W224                     VE 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  431920       0    431920          431920          0.00         0.00 ELABDU:top_module_spi
+i lint        W263                     VE 1150948 1150948  502760  431920       0         431920        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W289                     VE 1150948 1150948  502760  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W337                     VE 1150948 1150948  502760  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W416                     VE 1150948 1150948  502760  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W352                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W362                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W415a                    VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W486                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W499                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W502                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W71                      VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W240                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W287a                    VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W293                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W398                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W424                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W467                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W505                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W528                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        Prereqs_Usage            VE 1150948 1150948  502768  433832       0         433832      -16.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i morelint    Prereqs_ReportPortInfo-ML VE 1150948 1150948  502752  433832       0         433832        8.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i morelint    NoAssignX-ML             VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i morelint    ParamWidthMismatch-ML    VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i morelint    Postreqs_Usage_ML        VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i simulation  sim_race02               VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.1.3.1          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.10.1.4a        VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.10.1.4b        VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.1.4.5          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.1.5.3          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.2.3.3          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.3.1.6          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.10.2.3         VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.10.3.2a        VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.11.3.1         VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W19.DUExit               VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W123.DUExit              VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W499.DUExit              VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W240.DUExit              VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W467.DUExit              VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W528.DUExit              VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i morelint    NoAssignX-ML.DUExit      VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i starc2005   STARC05-2.11.3.1.DUExit  VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:top_module_spi
+i lint        W110                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W122                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W496a                    VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W496b                    VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W19                      VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W66                      VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W116                     VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W123                     VE 1150948 1150948  502768  433832       0         433832       16.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W156                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W215                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W216                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W218                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W224                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W263                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W289                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W337                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W416                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W352                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W362                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W415a                    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W486                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W499                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W502                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W71                      VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W240                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W287a                    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W293                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W398                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W424                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W467                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W505                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W528                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        Prereqs_Usage            VE 1150948 1150948  502784  433832       0         433832      -16.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i morelint    Prereqs_ReportPortInfo-ML VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i morelint    NoAssignX-ML             VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i morelint    ParamWidthMismatch-ML    VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i morelint    Postreqs_Usage_ML        VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i simulation  sim_race02               VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.1.3.1          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.10.1.4a        VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.10.1.4b        VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.1.4.5          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.1.5.3          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.2.3.3          VE 1150948 1150948  502768  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.3.1.6          VE 1150948 1150948  502768  433832       0         433832        8.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.10.2.3         VE 1150948 1150948  502776  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.10.3.2a        VE 1150948 1150948  502776  433832       0         433832        8.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.11.3.1         VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W19.DUExit               VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W123.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W499.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W240.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W467.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W528.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i morelint    NoAssignX-ML.DUExit      VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i starc2005   STARC05-2.11.3.1.DUExit  VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:serial_clock_generator
+i lint        W110                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W122                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W496a                    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W496b                    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W19                      VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W66                      VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W116                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W123                     VE 1150948 1150948  502784  433832       0         433832       16.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W156                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W215                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W216                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W218                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W224                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W263                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W289                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W337                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W416                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W352                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W362                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W415a                    VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W486                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W499                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W502                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W71                      VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W240                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W287a                    VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W293                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W398                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W424                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W467                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W505                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W528                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        Prereqs_Usage            VE 1150948 1150948  502800  433832       0         433832      -16.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i morelint    Prereqs_ReportPortInfo-ML VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i morelint    NoAssignX-ML             VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i morelint    ParamWidthMismatch-ML    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i morelint    Postreqs_Usage_ML        VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i simulation  sim_race02               VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.1.3.1          VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.10.1.4a        VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.10.1.4b        VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.1.4.5          VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.1.5.3          VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.2.3.3          VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.3.1.6          VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.10.2.3         VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.10.3.2a        VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.11.3.1         VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W19.DUExit               VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W123.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W499.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W240.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W467.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W528.DUExit              VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i morelint    NoAssignX-ML.DUExit      VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i starc2005   STARC05-2.11.3.1.DUExit  VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:slave_select
+i lint        W110                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W122                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W496a                    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W496b                    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W19                      VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W66                      VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W116                     VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W123                     VE 1150948 1150948  502784  433832       0         433832       16.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W156                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W215                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W216                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W218                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W224                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W263                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W289                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W337                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W416                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W352                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W362                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W415a                    VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W486                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W499                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W502                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W71                      VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W240                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W287a                    VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W293                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W398                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W424                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W467                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W505                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        W528                     VE 1150948 1150948  502800  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i lint        Prereqs_Usage            VE 1150948 1150948  502800  433832       0         433832      -16.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i morelint    Prereqs_ReportPortInfo-ML VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i morelint    NoAssignX-ML             VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i morelint    ParamWidthMismatch-ML    VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i morelint    Postreqs_Usage_ML        VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  433832       0    433832          433832          0.00         0.00 ELABDU:shift_register
+i simulation  sim_race02               VE 1150948 1150948  502784  433832       0         433832        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.1.3.1          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.10.1.4a        VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.10.1.4b        VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.1.4.5          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.1.5.3          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.2.3.3          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.3.1.6          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.10.2.3         VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.10.3.2a        VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.11.3.1         VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i lint        W19.DUExit               VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i lint        W123.DUExit              VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i lint        W499.DUExit              VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i lint        W240.DUExit              VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i lint        W467.DUExit              VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i lint        W528.DUExit              VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i morelint    NoAssignX-ML.DUExit      VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i starc2005   STARC05-2.11.3.1.DUExit  VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:shift_register
+i lint        W110                     VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W122                     VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W496a                    VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W496b                    VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W19                      VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W66                      VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W116                     VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.01         0.00 ELABDU:APB_slave_interface
+i lint        W123                     VE 1150948 1150948  502784  435240       0         435240       16.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W156                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W215                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W216                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W218                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W224                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W263                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W289                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W337                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W416                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W352                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W362                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W415a                    VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W486                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W499                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W502                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W71                      VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W240                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W287a                    VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W293                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W398                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W424                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W467                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W505                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W528                     VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        Prereqs_Usage            VE 1150948 1150948  502800  435240       0         435240      -16.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i morelint    Prereqs_ReportPortInfo-ML VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i morelint    NoAssignX-ML             VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i morelint    ParamWidthMismatch-ML    VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i morelint    Postreqs_Usage_ML        VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i simulation  sim_race02               VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.1.3.1          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.10.1.4a        VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.10.1.4b        VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.1.4.5          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.1.5.3          VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.2.3.3          VE 1150948 1150948  502784  435240       0         435240      -16.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.3.1.6          VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.10.2.3         VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.10.3.2a        VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.11.3.1         VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W19.DUExit               VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W123.DUExit              VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W499.DUExit              VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W240.DUExit              VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W467.DUExit              VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i lint        W528.DUExit              VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i morelint    NoAssignX-ML.DUExit      VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i starc2005   STARC05-2.11.3.1.DUExit  VE 1150948 1150948  502768  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:APB_slave_interface
+i SpyGlass    SG.LEXICAL(Read)         VE 1150948 1150948  502768  435240       0         435240       80.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/top_module_spi.v
+i SpyGlass    SG.LEXICAL(FilterForDesign) VE 1150948 1150948  502848  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/top_module_spi.v
+i morelint    ReportPortInfo-ML        VV 1150948 1150948  502848  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 LEXICAL:./../rtl/top_module_spi.v
+i SpyGlass    SG.LEXICAL(Delete)       VE 1150948 1150948  502848  435240       0         435240      -16.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/top_module_spi.v
+i SpyGlass    SG.LEXICAL(Read)         VE 1150948 1150948  502832  435240       0         435240      120.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/APB_slave_interface.v
+i SpyGlass    SG.LEXICAL(FilterForDesign) VE 1150948 1150948  502952  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/APB_slave_interface.v
+i morelint    ReportPortInfo-ML        VV 1150948 1150948  502952  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 LEXICAL:./../rtl/APB_slave_interface.v
+i SpyGlass    SG.LEXICAL(Delete)       VE 1150948 1150948  502952  435240       0         435240      -96.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/APB_slave_interface.v
+i SpyGlass    SG.LEXICAL(Read)         VE 1150948 1150948  502856  435240       0         435240       32.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/shift_register.v
+i SpyGlass    SG.LEXICAL(FilterForDesign) VE 1150948 1150948  502888  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/shift_register.v
+i morelint    ReportPortInfo-ML        VV 1150948 1150948  502888  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 LEXICAL:./../rtl/shift_register.v
+i SpyGlass    SG.LEXICAL(Delete)       VE 1150948 1150948  502888  435240       0         435240      -24.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/shift_register.v
+i SpyGlass    SG.LEXICAL(Read)         VE 1150948 1150948  502864  435240       0         435240        8.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/slave_select.v
+i SpyGlass    SG.LEXICAL(FilterForDesign) VE 1150948 1150948  502872  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/slave_select.v
+i morelint    ReportPortInfo-ML        VV 1150948 1150948  502872  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 LEXICAL:./../rtl/slave_select.v
+i SpyGlass    SG.LEXICAL(Delete)       VE 1150948 1150948  502872  435240       0         435240       -8.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/slave_select.v
+i SpyGlass    SG.LEXICAL(Read)         VE 1150948 1150948  502864  435240       0         435240       16.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/serial_clock_generator.v
+i SpyGlass    SG.LEXICAL(FilterForDesign) VE 1150948 1150948  502880  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/serial_clock_generator.v
+i morelint    ReportPortInfo-ML        VV 1150948 1150948  502880  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 LEXICAL:./../rtl/serial_clock_generator.v
+i SpyGlass    SG.LEXICAL(Delete)       VE 1150948 1150948  502880  435240       0         435240      -16.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:./../rtl/serial_clock_generator.v
+i SpyGlass    SGDC_waive24             VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive25             VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive31             VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    SGDC_waive35             VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 RTLDULIST:5
+i SpyGlass    checkCMD_mthresh         VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    SG.SDECLEANUP            VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:
+i SpyGlass    AnalyzeBBox              VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    DetectTopDesignUnits.Exit VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 RTLALLDULIST:
+i SpyGlass    AnalyzeBBox.Exit         VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    ElabSummary.Exit         VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    sdc_init_rule.Exit       VV 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i lint        W110.Exit                VE 1150948 1150948  502864  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W122.Exit                VE 1150948 1150948  502864  435240       0         435240      -32.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W496a.Exit               VE 1150948 1150948  502832  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W66.Exit                 VE 1150948 1150948  502832  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W116.Exit                VE 1150948 1150948  502832  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W123.Exit                VE 1150948 1150948  502832  435240       0         435240      -32.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W156.Exit                VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W215.Exit                VE 1150948 1150948  502800  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W216.Exit                VE 1150948 1150948  502800  435240       0         435240       -8.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W289.Exit                VE 1150948 1150948  502792  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W337.Exit                VE 1150948 1150948  502792  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W352.Exit                VE 1150948 1150948  502792  435240       0         435240       -8.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W362.Exit                VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W415a.Exit               VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W486.Exit                VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W499.Exit                VE 1150948 1150948  502784  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W502.Exit                VE 1150948 1150948  502784  435240       0         435240      -32.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W116.Exit                VH 1150948 1150948  502752  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W122.Exit                VH 1150948 1150948  502752  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W123.Exit                VH 1150948 1150948  502752  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W240.Exit                VE 1150948 1150948  502752  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W240.Exit                VH 1150948 1150948  502752  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W287a.Exit               VE 1150948 1150948  502752  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W398.Exit                VE 1150948 1150948  502752  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W528.Exit                VE 1150948 1150948  502752  435240       0         435240    -1368.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        W528.Exit                VH 1150948 1150948  501384  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i lint        Prereqs_Usage.Exit       VE 1150948 1150948  501384  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i morelint    Prereqs_ConstantInput-ML.Exit VH 1150948 1150948  501384  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i morelint    ReportPortInfo-ML.Exit   VV 1150948 1150948  501384  435240       0         435240      -96.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 LEXICAL:
+i morelint    PragmaComments-ML.Exit   VH 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 LEXICAL:
+i morelint    Prereqs_CheckTimeUnitandPrecision-ML.Exit VE 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 RTLDULIST:
+i morelint    Postreqs_Usage_ML.Exit   VE 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i morelint    NoXInCase-ML.Exit        VH 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i simulation  sim_race02.Exit          VE 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.1.3.1.Exit     VE 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.10.1.4a.Exit   VE 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.10.1.4b.Exit   VE 1150948 1150948  501296  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.10.2.3.Exit    VE 1150948 1150948  501296  435240       0         435240       -8.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i starc2005   STARC05-2.10.3.2a.Exit   VE 1150948 1150948  501288  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 ELABDU:
+i SpyGlass    ReportCheckDataSummary   VV 1150948 1150948  501296  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 SETUP:
+i SpyGlass    SG.SDEDATA(childElab)    VV 1150948 1150948  501296  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:
+i SpyGlass    SG.MM.MERGE              VV 1150948 1150948  501296  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:(null)
+i SpyGlass    SG.MESSAGETAG            VV 1150948 1150948  501040  435240       0         435240       16.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.01 NONE:
+i SpyGlass    SG.SMDB.DUID(restore)    VV 1150948 1150948  501056  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.01         0.00 NONE:(null)
+i SpyGlass    SG.SMDB.DUID(update)     VV 1150948 1150948  501056  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:(null)
+i SpyGlass    SG.DeferredWrite(PendingWriters) VV 1150948 1150948  501048  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:
+i SpyGlass    SG.ATTRDUMP              VV 1150948 1150948  501048  435240       0         435240        0.0       0 1150948 1150948  435240       0    435240          435240          0.00         0.00 NONE:
+
+
+
+#
+# Table II: Cumulative memory and time data for events
+##
+## Short explanation of different columns follows:
+## ---------------------------------------------------------------------
+## Cumulative Mem        --> total memory(in KB) consumed by <Event>
+## CumulativeCpuTime     --> total cpu time(in seconds) taken by <Event>
+## CumulativeClkTime     --> total elapsed time(in seconds) taken by <Event>
+## ---------------------------------------------------------------------
+##
+## Description: All the rows of Table-II begin with a 'c' so that scripts
+##       can filter the cumulative table data and distinguish
+##       them from the data of Table-I.
+##
+##       This table is sorted on the basis of 'CumulativeCpuTime'.
+##
+##       The entries for which 'CumulativeMem', 'CumulativeCpuTime' and 'CumulativeClkTime'
+##       are zero, do not appear in this table.
+##
+## Sample unix command:
+##       -> To get top 10 highest cumulative time events
+##      prompt> grep "^c " spyglass.perflog | sort -rn -k 5 | head -10
+##
+##
+#-------------------------------------------------------------------------------------------#
+#Policy     Event                  CumulativeMem  CumulativeCpuTime   CumulativeClkTime  Type
+#-------------------------------------------------------------------------------------------#
+c SpyGlass    SG.PERL.Init                71872.0            1.97                 1.87  ID
+c SpyGlass    SG.COPYRULES                17512.0            0.26                 0.27  NONE
+c SpyGlass    SG.ELAB                     65968.0            0.01                 0.00  NONE
+c SpyGlass    SG.VIRLOAD                    176.0            0.01                 0.00  NONE
+c SpyGlass    ReportRuleNotRun                0.0            0.01                 0.01  SETUP
+c SpyGlass    ElabSummary                     0.0            0.01                 0.00  SETUP
+c lint        W116                            0.0            0.01                 0.00  ELABDU
+c SpyGlass    SG.SMDB.DUID(restore)           0.0            0.01                 0.00  NONE
+c SpyGlass    SG.HDLPARSE                 65624.0            0.00                 0.00  NONE
+c SpyGlass    SG.SGOM                      2376.0            0.00                 0.00  NONE
+c lint        W528.Init                    1984.0            0.00                 0.00  ELABDU
+c lint        W528.Exit                   -1368.0            0.00                 0.00  ELABDU
+c SpyGlass    SG.SETVCSLIB                  744.0            0.00                 0.00  NONE
+c SpyGlass    SG.LEXICAL(Read)              256.0            0.00                 0.00  NONE
+c SpyGlass    SG.LEXICAL(Delete)           -160.0            0.00                 0.00  NONE
+c morelint    ReportPortInfo-ML.Init         96.0            0.00                 0.00  LEXICAL
+c morelint    ReportPortInfo-ML.Exit        -96.0            0.00                 0.00  LEXICAL
+c SpyGlass    sdc_init_rule                  80.0            0.00                 0.00  SETUP
+c lint        W123                           80.0            0.00                 0.00  ELABDU
+c lint        Prereqs_Usage                 -80.0            0.00                 0.00  ELABDU
+c SpyGlass    SG.WAIVE(StopModules)         -56.0            0.00                 0.00  NONE
+c SpyGlass    SGDC_memorywritepin04.Init       40.0            0.00                 0.00  RTLALLDULIST
+c lint        W123.Init                      40.0            0.00                 0.00  ELABDU
+c SpyGlass    GenerateConfMap.Init          -32.0            0.00                 0.00  RTLALLDULIST
+c SpyGlass    SGDC_require_path03.Init      -32.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_require_value03.Init       32.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_set_case_analysis_LC.Init       32.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_abstract_port03.Init      -32.0            0.00                 0.00  SETUP
+c SpyGlass    STX_VH_437.Init                32.0            0.00                 0.00  SETUP
+c SpyGlass    sdc_init_rule.Init             32.0            0.00                 0.00  SETUP
+c lint        W122.Init                      32.0            0.00                 0.00  ELABDU
+c lint        W502.Init                      32.0            0.00                 0.00  ELABDU
+c SpyGlass    SGDC_sdcschema02               32.0            0.00                 0.00  SETUP
+c lint        W122.Exit                     -32.0            0.00                 0.00  ELABDU
+c lint        W123.Exit                     -32.0            0.00                 0.00  ELABDU
+c lint        W502.Exit                     -32.0            0.00                 0.00  ELABDU
+c SpyGlass    SG.VIR2VE                      24.0            0.00                 0.00  NONE
+c SpyGlass    SG.RTLSEMCHECK                 24.0            0.00                 0.00  NONE
+c SpyGlass    InfoAnalyzeBBox.Init           16.0            0.00                 0.00  SETUP
+c SpyGlass    InfoSglibVersionSummary.Init       16.0            0.00                 0.00  SETUP
+c SpyGlass    HdlLibDuCheck_01.Init          16.0            0.00                 0.00  SETUP
+c lint        W289.Init                      16.0            0.00                 0.00  ELABDU
+c starc2005   STARC05-2.2.3.3.Init           16.0            0.00                 0.00  ELABDU
+c SpyGlass    SG.SDEDATA(span)               16.0            0.00                 0.00  NONE
+c starc2005   STARC05-2.2.3.3               -16.0            0.00                 0.00  ELABDU
+c SpyGlass    SG.MESSAGETAG                  16.0            0.00                 0.01  NONE
+c SpyGlass    SGDC_reset02.Init               8.0            0.00                 0.00  RTLALLDULIST
+c SpyGlass    SGDC_voltagedomain05.Init        8.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_voltagedomain07.Init        8.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_powerdomainoutputs02.Init        8.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_power_data01.Init          8.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_abstract_port06.Init        8.0            0.00                 0.00  SETUP
+c lint        W215.Init                       8.0            0.00                 0.00  ELABDU
+c morelint    PragmaComments-ML.Init          8.0            0.00                 0.00  LEXICAL
+c starc2005   STARC05-2.1.3.1.Init            8.0            0.00                 0.00  ELABDU
+c starc2005   STARC05-2.10.1.4b.Init          8.0            0.00                 0.00  ELABDU
+c SpyGlass    DetectTopDesignUnits            8.0            0.00                 0.00  RTLALLDULIST
+c SpyGlass    SGDC_require_path03.Exit       -8.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_voltagedomain07.Exit       -8.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_powerdomainoutputs02.Exit       -8.0            0.00                 0.00  SETUP
+c SpyGlass    SGDC_abstract_port15.Exit       -8.0            0.00                 0.00  SETUP
+c lint        W422                            8.0            0.00                 0.00  RTLDULIST
+c morelint    Prereqs_ReportPortInfo-ML        8.0            0.00                 0.00  ELABDU
+c starc2005   STARC05-2.3.1.6                 8.0            0.00                 0.00  ELABDU
+c starc2005   STARC05-2.10.3.2a               8.0            0.00                 0.00  ELABDU
+c lint        W216.Exit                      -8.0            0.00                 0.00  ELABDU
+c lint        W352.Exit                      -8.0            0.00                 0.00  ELABDU
+c starc2005   STARC05-2.10.2.3.Exit          -8.0            0.00                 0.00  ELABDU
+##End of Table II entries
+
+i SpyGlass    SG.FREEJAGMEM            VH 1150988 1150952  432016  437136       0         437136    -1224.0       0 1150952 1150988  437136       0    437136          437136          0.00         0.00 NONE:
+i SpyGlass    SG.PERL.Exit             VV 1150988 1150952  424376  -50584.0  -33220 1117732 1150988          0.04         0.03 ID:2
+i SpyGlass    SG.AUTO_MIG.Exit         VV 1150988 1117732  373112   -1304.0       0 1117732 1150988          0.00         0.00 ID:2
+i SpyGlass    SG.PERL.Exit             VV 1150988 1117732  371808       0.0       0 1117732 1150988          0.00         0.00 ID:2
+i SpyGlass    SG.AUTO_MIG.Exit         VV 1150988 1117732  371808       0.0       0 1117732 1150988          0.00         0.00 ID:2

@@ -1,0 +1,179 @@
+
+  -----------------------------------------------------------------------------
+  Report Summary
+  -----------------------------------------------------------------------------
+  Product Info
+    Name    : VC Static Master Shell
+    Version : T-2022.06 -- May 30, 2022
+
+  Report Info
+    Created : Apr 08, 2026  14:29:55
+
+    TopLevelModule: top_module_spi
+
+  -----------------------------------------------------------------------------
+  Management Summary
+  -----------------------------------------------------------------------------
+  Stage             Family      Fatals    Errors  Warnings     Infos
+  -----             --------  --------  --------  --------  --------
+  LANGUAGE_CHECK    CODING           0         0         0         1
+  STRUCTURAL_CHECK  CODING           0         0         1        10
+  -----             --------  --------  --------  --------  --------
+  Total                              0         0         1        11
+
+
+  -----------------------------------------------------------------------------
+  Tree Summary
+  -----------------------------------------------------------------------------
+  Severity  Stage             Tag                  Count
+  --------  -----             -------------------  -----
+  warning   STRUCTURAL_CHECK  STARC05-1.3.1.3          1
+  info      LANGUAGE_CHECK    ReportPortInfo-ML        1
+  info      STRUCTURAL_CHECK  RegInputOutput-ML       10
+  --------  -----             -------------------  -----
+  Total                                               12
+
+
+
+  -----------------------------------------------------------------------------
+  STARC05-1.3.1.3  (1 warning/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : STARC05-1.3.1.3
+  Description         : Asynchronous [SetOrReset] signal '[SeqSetRstNet]' ([FlopOrLatch]: '[DesignSeqNet]') used as non-[SetOrReset]/synchronous-[SetOrReset] at instance '[DesignInstanceName]' (File Name: '[RTL_FILENAME]' ,Line no.: '[RTL_LINE_NUM]')
+  Violation           : Lint:1
+  Goal                : lint_rtl
+  FileName            : ./../rtl/serial_clock_generator.v
+  LineNumber          : 15
+  Statement           : if(!presetn)
+  SetOrReset          : reset
+  FlopOrLatch         : flop
+  SeqSetRstNet        : presetn
+  DesignSeqNet        : SCG/sclk_o
+  DesignInstanceName  : APB_INTERFACE/state/D[0]
+  RTL_FILENAME        : ./../rtl/APB_slave_interface.v
+  RTL_LINE_NUM        : 35
+  Module              : top_module_spi
+
+  -----------------------------------------------------------------------------
+  RegInputOutput-ML  (10 infos/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:3
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 2
+  Statement           : input pclk,presetn,pwrite_i,psel_i,penable_i,miso_i;
+  Signal              : psel_i
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:4
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 2
+  Statement           : input pclk,presetn,pwrite_i,psel_i,penable_i,miso_i;
+  Signal              : penable_i
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:8
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 5
+  Statement           : output ss_o,sclk_o,spi_interrupt_request_o,mosi_o,pready_o,pslverr_o;
+  Signal              : pslverr_o
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:5
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 2
+  Statement           : input pclk,presetn,pwrite_i,psel_i,penable_i,miso_i;
+  Signal              : miso_i
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:6
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 5
+  Statement           : output ss_o,sclk_o,spi_interrupt_request_o,mosi_o,pready_o,pslverr_o;
+  Signal              : spi_interrupt_request_o
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:11
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 6
+  Statement           : output [7:0]prdata_o;
+  Signal              : prdata_o[7:0]
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:7
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 5
+  Statement           : output ss_o,sclk_o,spi_interrupt_request_o,mosi_o,pready_o,pslverr_o;
+  Signal              : pready_o
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:9
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 3
+  Statement           : input [2:0]paddr_i;
+  Signal              : paddr_i[2:0]
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:10
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 4
+  Statement           : input [7:0]pwdata_i;
+  Signal              : pwdata_i[7:0]
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:2
+  Goal                : lint_rtl
+  FileName            : ./../rtl/top_module_spi.v
+  LineNumber          : 2
+  Statement           : input pclk,presetn,pwrite_i,psel_i,penable_i,miso_i;
+  Signal              : pwrite_i
+  Module              : top_module_spi
+  DesignObjHierarchy  : top_module_spi
+
+  -----------------------------------------------------------------------------
+  ReportPortInfo-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : ReportPortInfo-ML
+  Description   : Port Information for top design unit has been generated. For details see report ReportPortInfo.rpt
+  Violation     : Lint:12
+  Goal          : lint_rtl
+  FileName      : /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/sim/vcst_rtdb/spyglass/vc_lint0/top_module_spi/VC_GOAL0/spyglass_reports/morelint/ReportPortInfo
+  LineNumber    : 1
+  Statement     : #     Comment          : Report Top Level Module Port Info

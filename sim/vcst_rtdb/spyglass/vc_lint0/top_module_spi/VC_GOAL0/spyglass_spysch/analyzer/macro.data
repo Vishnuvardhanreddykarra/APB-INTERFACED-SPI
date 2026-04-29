@@ -1,0 +1,6 @@
+22 serialization::archive 18 0 0 17030 0 0 0 0 5 0 2 1 0
+0 82 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v 0 0 0 0 0 0 0 0 -1 2
+1 87 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v 0 0 0 0 -1 2
+2 82 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v 0 0 0 0 -1 2
+3 80 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v 0 0 0 0 -1 2
+4 90 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v 0 0 0 0 -1 0 0 5 0 0 0 87 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/APB_slave_interface.v 2 1 90 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/serial_clock_generator.v 2 4 82 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/shift_register.v 2 2 80 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/slave_select.v 2 3 82 /home1/B127/KVVreddy/VLSI_RN_OFFLINE/Verilog_labs/SPI_PROJECT/rtl/top_module_spi.v 2 0 0 0 0 0

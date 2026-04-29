@@ -1,0 +1,75 @@
+(2026-04-08 14:29:38),0.000616538,0,start,964.867,13,LicenseMgr Init : 
+(2026-04-08 14:29:39),0.0132296,0,end,971.594,14,LicenseMgr Init : 
+(2026-04-08 14:29:42),0.0599076,0,start,1439.93,375,SQL_DB_Save_Main
+(2026-04-08 14:29:42),0.0602674,0,end,1439.93,375,SQL_DB_Save_Main
+(2026-04-08 14:29:43),0.0766878,0,start,1439.93,375,SQL_DB_Save_Main
+(2026-04-08 14:29:43),0.077063,0,end,1439.93,375,SQL_DB_Save_Main
+(2026-04-08 14:29:45),0.113187,0,start,1439.93,378,Analyze 
+(2026-04-08 14:29:45),0.117453,0,end,1439.93,378,Analyze 
+(2026-04-08 14:29:45),0.117454,0,start,1439.93,378,Load VCS Message: 
+(2026-04-08 14:29:45),0.117458,0,end,1439.93,378,Load VCS Message: 
+(2026-04-08 14:29:46),0.124747,0,start,1439.93,386,Elaborate : 
+(2026-04-08 14:29:49),0.17395,0,end,1439.93,387,Elaborate : 
+(2026-04-08 14:29:49),0.173952,0,start,1439.93,387,Load VCS Message: 
+(2026-04-08 14:29:49),0.174255,0,end,1439.93,387,Load VCS Message: 
+(2026-04-08 14:29:49),0.174256,0,start,1439.93,387,LoadCircuitModel : 
+(2026-04-08 14:29:49),0.174288,0,start,1439.93,388,VsiLib_Restore : 
+(2026-04-08 14:29:49),0.174289,0,end,1439.93,388,VsiLib_Restore : 
+(2026-04-08 14:29:49),0.17429,0,end,1439.93,388,LoadCircuitModel : 
+(2026-04-08 14:29:49),0.174291,0,start,1439.93,388,BuildNetlist : 
+(2026-04-08 14:29:49),0.174292,0,start,1439.93,388,NLDM Build : 
+(2026-04-08 14:29:49),0.174407,0,end,1439.93,402,NLDM Build : 
+(2026-04-08 14:29:49),0.174409,1,start,1439.93,402,Cell properties : 
+(2026-04-08 14:29:49),0.174411,1,end,1439.93,402,Cell properties : 
+(2026-04-08 14:29:49),0.174411,0,end,1439.93,402,BuildNetlist : 
+(2026-04-08 14:29:49),0.174471,0,start,1439.93,402,populate SSF data: 
+(2026-04-08 14:29:49),0.174472,0,end,1439.93,402,populate SSF data: 
+(2026-04-08 14:29:49),0.174473,0,start,1439.93,402,DumpGateCountStats : 
+(2026-04-08 14:29:49),0.174476,0,end,1439.93,402,DumpGateCountStats : 
+(2026-04-08 14:29:49),0.174477,0,start,1439.93,402,RunReductionEngine : 
+(2026-04-08 14:29:49),0.174531,1,start,1439.93,411,BlockEnginePropagation : 
+(2026-04-08 14:29:49),0.17455,1,end,1439.93,411,BlockEnginePropagation : 
+(2026-04-08 14:29:49),0.174552,0,end,1439.93,411,RunReductionEngine : 
+(2026-04-08 14:29:49),0.174553,1,start,1439.93,411,ModuleDesignPropagation : 
+(2026-04-08 14:29:49),0.174553,1,end,1439.93,411,ModuleDesignPropagation : 
+(2026-04-08 14:29:49),0.174575,0,start,1439.93,411,Mdm2Nschema : 
+(2026-04-08 14:29:49),0.175084,0,start,1462.25,416,Infer Setup : 
+(2026-04-08 14:29:49),0.175086,1,start,1462.25,416,_nameToNet Map clear : 
+(2026-04-08 14:29:49),0.175087,1,end,1462.25,416,_nameToNet Map clear : 
+(2026-04-08 14:29:49),0.175087,1,start,1462.25,416,ConstantPropagation : 
+(2026-04-08 14:29:49),0.175088,1,start,1462.25,416,UserConstantPropagation : 
+(2026-04-08 14:29:49),0.175088,1,end,1462.25,416,UserConstantPropagation : 
+(2026-04-08 14:29:49),0.175089,1,start,1462.25,416,DynamicUserCasePropagation : 
+(2026-04-08 14:29:49),0.17509,1,end,1462.25,416,DynamicUserCasePropagation : 
+(2026-04-08 14:29:49),0.17509,1,start,1462.25,416,DesignConstantPropagation : 
+(2026-04-08 14:29:49),0.175107,1,end,1462.25,416,DesignConstantPropagation : 
+(2026-04-08 14:29:49),0.175108,1,start,1462.25,416,HybridSeqPropagation : 
+(2026-04-08 14:29:49),0.17511,1,end,1462.25,416,HybridSeqPropagation : 
+(2026-04-08 14:29:49),0.17511,1,start,1462.25,416,ReverseConstPropagationOnBiDir: 
+(2026-04-08 14:29:49),0.175111,1,end,1462.25,416,ReverseConstPropagationOnBiDir: 
+(2026-04-08 14:29:49),0.175112,1,end,1462.25,416,ConstantPropagation : 
+(2026-04-08 14:29:49),0.175113,0,start,1462.25,416,populateInfoToView : 
+(2026-04-08 14:29:49),0.175114,0,end,1462.25,416,populateInfoToView : 
+(2026-04-08 14:29:49),0.175126,0,end,1462.25,416,Infer Setup : 
+(2026-04-08 14:29:49),0.175132,0,start,1462.25,416,Infer Setup : 
+(2026-04-08 14:29:49),0.175868,0,end,1462.25,416,Infer Setup : 
+(2026-04-08 14:29:49),0.175874,0,start,1462.25,416,evaluateGenClocksForBlockedPaths: 
+(2026-04-08 14:29:49),0.175875,0,end,1462.25,416,evaluateGenClocksForBlockedPaths: 
+(2026-04-08 14:29:53),0.25105,0,start,1504.77,419,SQL Mem : CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:53),0.251051,0,end,1504.77,419,SQL Mem : CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:54),0.257627,0,start,1507.46,419,SQL Mem : CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:54),0.257628,0,end,1507.46,419,SQL Mem : CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:54),0.25763,0,start,1507.46,419,SQL Mem : CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:54),0.257631,0,end,1507.46,419,SQL Mem : CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:54),0.258126,0,start,1507.46,426,PragmaWaiverGen: 
+(2026-04-08 14:29:54),0.258129,0,start,1507.46,426,PragmaWaiverUsingViol : 
+(2026-04-08 14:29:54),0.258133,0,end,1507.46,426,PragmaWaiverUsingViol : 
+(2026-04-08 14:29:54),0.25814,0,end,1507.46,426,PragmaWaiverGen: 
+(2026-04-08 14:29:54),0.258141,0,start,1507.46,426,PragmaWaiverApply: 
+(2026-04-08 14:29:54),0.258703,0,start,1507.46,427,generatePragmaWaiverCommands: 
+(2026-04-08 14:29:54),0.258704,0,end,1507.46,427,generatePragmaWaiverCommands: 
+(2026-04-08 14:29:54),0.258705,0,end,1507.46,427,PragmaWaiverApply: 
+(2026-04-08 14:29:54),0.25871,0,start,1507.46,426,SQL Index (add_index) :CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:54),0.258716,0,end,1507.46,426,SQL Index (add_index) :CurrMem: 22 mb, PeakMem: 24 mb 
+(2026-04-08 14:29:55),0.277654,0,start,1507.46,426,ApplyPendingWaiver
+(2026-04-08 14:29:55),0.277657,0,end,1507.46,426,ApplyPendingWaiver

@@ -1,0 +1,16 @@
+Module Name,Module Type,Port Name,Direction,Width,Index,Comment Source,Comment 
+top_module_spi,Top_Level,pclk,INPUT,1,-,-,-
+top_module_spi,Top_Level,presetn,INPUT,1,-,-,-
+top_module_spi,Top_Level,paddr_i,INPUT,3,[2:0],-,-
+top_module_spi,Top_Level,pwrite_i,INPUT,1,-,-,-
+top_module_spi,Top_Level,psel_i,INPUT,1,-,-,-
+top_module_spi,Top_Level,penable_i,INPUT,1,-,-,-
+top_module_spi,Top_Level,pwdata_i,INPUT,8,[7:0],-,-
+top_module_spi,Top_Level,miso_i,INPUT,1,-,-,-
+top_module_spi,Top_Level,ss_o,OUTPUT,1,-,-,-
+top_module_spi,Top_Level,sclk_o,OUTPUT,1,-,-,-
+top_module_spi,Top_Level,spi_interrupt_request_o,OUTPUT,1,-,-,-
+top_module_spi,Top_Level,mosi_o,OUTPUT,1,-,-,-
+top_module_spi,Top_Level,prdata_o,OUTPUT,8,[7:0],-,-
+top_module_spi,Top_Level,pready_o,OUTPUT,1,-,-,-
+top_module_spi,Top_Level,pslverr_o,OUTPUT,1,-,-,-

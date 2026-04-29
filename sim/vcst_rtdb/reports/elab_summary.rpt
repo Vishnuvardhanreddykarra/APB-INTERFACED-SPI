@@ -1,0 +1,54 @@
+###############################################################
+ # This report contains names of design units along with parameter
+ # values and self instances.
+ # Some parameters may have more than one possible values for that
+ # design unit, values will be unique for instances. It is indicated as
+ # "Multiple Values".
+ # In some cases instance count shown may be less than actual instance
+ # count in the design due to optimizations. It is indicated as
+ # "Optimized".
+###############################################################
+
+
+Design Unit Name: 'top_module_spi', (./../rtl/top_module_spi.v:1)
+    Parameters (Total 0)
+    Instances (Total: 0)
+=============================================
+
+
+Design Unit Name: 'serial_clock_generator', (./../rtl/serial_clock_generator.v:1)
+    Parameters (Total 0)
+    Instances (Total 1)(Optimized)
+        top_module_spi/SCG
+=============================================
+
+
+Design Unit Name: 'slave_select', (./../rtl/slave_select.v:1)
+    Parameters (Total 2)
+        RUN = 2'b00  (default: 2'b00)
+        WAIT = 2'b01  (default: 2'b01)
+    Instances (Total 1)(Optimized)
+        top_module_spi/SLAVE
+=============================================
+
+
+Design Unit Name: 'shift_register', (./../rtl/shift_register.v:1)
+    Parameters (Total 0)
+    Instances (Total 1)(Optimized)
+        top_module_spi/SHIFT_REG
+=============================================
+
+
+Design Unit Name: 'APB_slave_interface', (./../rtl/APB_slave_interface.v:1)
+    Parameters (Total 6)
+        spi_run = 2'b00  (default: 2'b00)
+        spi_wait = 2'b01  (default: 2'b01)
+        spi_stop = 2'b11  (default: 2'b11)
+        idle = 2'b00  (default: 2'b00)
+        setup = 2'b01  (default: 2'b01)
+        enable = 2'b10  (default: 2'b10)
+    Instances (Total 1)(Optimized)
+        top_module_spi/APB_INTERFACE
+=============================================
+
+
